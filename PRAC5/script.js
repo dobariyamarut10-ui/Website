@@ -1,8 +1,7 @@
+
 document.addEventListener("DOMContentLoaded", function () {
 
-    // ==========================================
     // NOTIFICATION
-    // ==========================================
 
     const notification =
         document.getElementById("notification");
@@ -21,9 +20,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // ==========================================
+
     // HAMBURGER MENU
-    // ==========================================
 
     const menuButton =
         document.getElementById("menuButton");
@@ -42,9 +40,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // ==========================================
+
     // DARK / LIGHT MODE
-    // ==========================================
 
     const themeButton =
         document.getElementById("themeButton");
@@ -70,9 +67,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // ==========================================
+
     // FAQ
-    // ==========================================
 
     const questions =
         document.querySelectorAll(".faq-question");
@@ -103,9 +99,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // ==========================================
+
     // MODAL
-    // ==========================================
 
     const modal =
         document.getElementById("registrationModal");
@@ -166,9 +161,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // ==========================================
+
     // IMAGE SLIDER
-    // ==========================================
 
     const sliderImage =
         document.getElementById("sliderImage");
@@ -295,9 +289,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // ==================================================
+
     // SIGNUP FORM VALIDATION
-    // ==================================================
 
     const signupForm =
         document.getElementById("signupForm");
@@ -307,55 +300,29 @@ document.addEventListener("DOMContentLoaded", function () {
 
         signupForm.addEventListener("submit", function (event) {
 
-            // Stop form from submitting
-            // until validation is completed
-
             event.preventDefault();
 
 
-            // ==========================================
             // REGULAR EXPRESSIONS
-            // ==========================================
-
-            // Name:
-            // Only alphabets and spaces
-            // Minimum 2 characters
-            // Maximum 50 characters
 
             const nameRegex =
                 /^[A-Za-z ]{2,50}$/;
 
 
-            // Email:
-            // Example:
-            // abc@gmail.com
-
             const emailRegex =
                 /^[\w.-]+@[\w.-]+\.\w{2,}$/;
 
-
-            // Mobile:
-            // Indian mobile number
-            // Starts with 6, 7, 8 or 9
-            // Total 10 digits
 
             const mobileRegex =
                 /^[6-9]\d{9}$/;
 
 
-            // Password:
-            // Minimum 8 characters
-            // At least one lowercase letter
-            // At least one uppercase letter
-            // At least one digit
-
             const passwordRegex =
                 /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
 
 
-            // ==========================================
+
             // GET VALUES FROM FORM
-            // ==========================================
 
             const name =
                 document
@@ -414,9 +381,8 @@ document.addEventListener("DOMContentLoaded", function () {
                     .checked;
 
 
-            // ==========================================
+
             // CLEAR PREVIOUS ERROR MESSAGES
-            // ==========================================
 
             document
                 .querySelectorAll(".error-message")
@@ -427,14 +393,14 @@ document.addEventListener("DOMContentLoaded", function () {
                 });
 
 
+
             // Assume form is valid
 
             let valid = true;
 
 
-            // ==========================================
+
             // 1. NAME VALIDATION
-            // ==========================================
 
             if (!nameRegex.test(name)) {
 
@@ -448,9 +414,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // 2. EMAIL VALIDATION
-            // ==========================================
 
             if (!emailRegex.test(email)) {
 
@@ -464,9 +429,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // 3. MOBILE NUMBER VALIDATION
-            // ==========================================
 
             if (!mobileRegex.test(mobile)) {
 
@@ -480,9 +444,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // 4. PASSWORD VALIDATION
-            // ==========================================
 
             if (!passwordRegex.test(password)) {
 
@@ -496,9 +459,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // 5. CONFIRM PASSWORD VALIDATION
-            // ==========================================
 
             if (password !== confirmPassword) {
 
@@ -512,9 +474,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // 6. COURSE VALIDATION
-            // ==========================================
 
             if (course === "") {
 
@@ -528,9 +489,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // 7. YEAR VALIDATION
-            // ==========================================
 
             if (
                 year === "" ||
@@ -548,9 +508,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // 8. GENDER VALIDATION
-            // ==========================================
 
             if (!gender) {
 
@@ -564,9 +523,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // 9. TERMS & CONDITIONS VALIDATION
-            // ==========================================
 
             if (!terms) {
 
@@ -580,9 +538,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // IF EVERYTHING IS VALID
-            // ==========================================
 
             if (valid) {
 
@@ -597,9 +554,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // ==================================================
+
     // LOGIN FORM VALIDATION
-    // ==================================================
 
     const loginForm =
         document.getElementById("loginForm");
@@ -609,14 +565,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
         loginForm.addEventListener("submit", function (event) {
 
-            // Stop normal form submission
-
             event.preventDefault();
 
 
-            // ==========================================
+
             // REGULAR EXPRESSIONS
-            // ==========================================
 
             const emailRegex =
                 /^[\w.-]+@[\w.-]+\.\w{2,}$/;
@@ -626,9 +579,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
 
 
-            // ==========================================
+
             // GET LOGIN VALUES
-            // ==========================================
 
             const email =
                 document
@@ -643,9 +595,8 @@ document.addEventListener("DOMContentLoaded", function () {
                     .value;
 
 
-            // ==========================================
+
             // CLEAR OLD ERRORS
-            // ==========================================
 
             document
                 .getElementById("loginEmailError")
@@ -657,14 +608,14 @@ document.addEventListener("DOMContentLoaded", function () {
                 .textContent = "";
 
 
+
             // Assume valid
 
             let valid = true;
 
 
-            // ==========================================
+
             // EMAIL VALIDATION
-            // ==========================================
 
             if (!emailRegex.test(email)) {
 
@@ -678,9 +629,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // PASSWORD VALIDATION
-            // ==========================================
 
             if (!passwordRegex.test(password)) {
 
@@ -694,9 +644,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
 
-            // ==========================================
+
             // LOGIN SUCCESS
-            // ==========================================
 
             if (valid) {
 
