@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="page-login">
+
+    <header class="header">
+
+        <div class="logo-section">
+
+            <img src="StudentHub.png" alt="Logo">
+
+            <h1>Welcome to Student Portal</h1>
+
+        </div>
+
+        <nav class="navbar">
+
+            <a href="Home.html">Home</a>
+
+            <a href="Signup.html">Signup</a>
+
+            <a href="event.html">Eventsal</a>
+
+            <a href="Timetable.html">Timetable</a>
+
+            <a href="About.html">About Us</a>
+
+            <a href="Courses.html">Courses</a>
+
+            <a href="Admission.html">Admission</a>
+
+            <a href="FAQ.html">FAQ</a>
+
+            <a href="Help.html">Help</a>
+
+        </nav>
+
+    </header>
+
+
+    <h2 class="login-title">Student Login</h2>
+
+
+    <form class="form-box" id="loginForm" action="login.php" method="POST">
+
+        <p>
+            <b>Email</b>
+        </p>
+
+        <input type="email" id="loginEmail" name="email" placeholder="Enter your email" required>
+
+        <small id="loginEmailError" class="error-message"></small>
+
+        <br><br>
+
+        <p>
+            <b>Password</b>
+        </p>
+
+        <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required>
+
+        <small id="loginPasswordError" class="error-message"></small>
+
+        <br><br>
+
+        <input type="checkbox" id="rememberMe" name="rememberMe" value="yes">
+
+        <span>Remember Me</span>
+
+        <a href="#" class="forgot">Forgot Password?</a>
+
+        <br><br>
+
+        <input type="submit" value="Login" class="login-button">
+
+        <p class="login-signup">
+
+            Don't have an account?
+
+            <a href="Signup.html" class="signup-link">Sign Up</a>
+
+        </p>
+
+    </form>
+
+
+    <footer class="footer">
+
+        <p>&copy; 2026 Student Hub | All Rights Reserved</p>
+
+    </footer>
+
+</body>
+
+</html>
